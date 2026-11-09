@@ -1,3 +1,4 @@
+# RAG AI Agent - GitHub Version
 import os           # Lets Python talk to the operating system — we use it to read the API key.
 import sys          # Lets us exit the program cleanly if something goes wrong.
 
@@ -6,8 +7,7 @@ import faiss                              # FAISS: Facebook AI Similarity Search
 from sentence_transformers import SentenceTransformer  # Converts text into semantic embeddings.
 from dotenv import load_dotenv            # Reads the .env file and loads secret values like API keys.
 from openai import OpenAI                 # The OpenAI-compatible library — works with Groq too.
-
-
+                                
 load_dotenv()
 api_key = os.getenv("GROQ_API_KEY")
 
